@@ -7,7 +7,7 @@ gem "pg", "~> 1.1"
 
 # ROM persistence (relations, repos) with the SQL adapter.
 gem "rom", "~> 5.4"
-gem "rom-sql", "~> 3.7"
+gem "rom-sql", "~> 3.8"
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
